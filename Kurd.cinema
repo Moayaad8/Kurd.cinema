@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kurd.cinema</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0d1117;
+      color: #f0f6fc;
+      padding: 24px 16px;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      border-bottom: 1px solid #30363d;
+      padding-bottom: 14px;
+    }
+    h1 { margin: 0; color: #58a6ff; font-size: 26px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .tag {
+      display: inline-block;
+      background: #1f6feb33;
+      color: #79c0ff;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+    .card h2 { margin: 4px 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: #8b949e; font-size: 14px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Kurd.cinema</h1>
+      <span>کورد سینەما</span>
+    </header>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">دراما</span>
+        <h2>فیلمێ ئێکێ</h2>
+        <p>کورتەیەک ل سەر فیلمی، ساڵا دەرکەفتنێ و هەلسەنگاندن.</p>
+      </div>
+      <div class="card">
+        <span class="tag">ئەکشن</span>
+        <h2>فیلمێ دووێ</h2>
+        <p>ل ڤێرە دشێی زانیاریێن ئەکتەران و لینکێ ترەیلەری دابنێی.</p>
+      </div>
+      <div class="card">
+        <span class="tag">زنجیرە</span>
+        <h2>زنجیرەیا سیێ</h2>
+        <p>لیستا وەرزان و ئەڵقەیێن نوی ب شێوەیەکێ رێکخراو.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
